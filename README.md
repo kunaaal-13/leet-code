@@ -46,6 +46,7 @@ my dsa solutions
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kunaaal-13/leet-code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/kunaaal-13/leet-code/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/kunaaal-13/leet-code/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/kunaaal-13/leet-code/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/kunaaal-13/leet-code/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/kunaaal-13/leet-code/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/kunaaal-13/leet-code/tree/master/0238-product-of-array-except-self) |
@@ -309,6 +310,7 @@ my dsa solutions
 | [0118-pascals-triangle](https://github.com/kunaaal-13/leet-code/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/kunaaal-13/leet-code/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kunaaal-13/leet-code/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0198-house-robber](https://github.com/kunaaal-13/leet-code/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/kunaaal-13/leet-code/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/kunaaal-13/leet-code/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/kunaaal-13/leet-code/tree/master/0509-fibonacci-number) |
